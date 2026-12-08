@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "072d06b3-b1c0-41af-b8d2-cd4d55c2f5df",
+      "email": "admin@gmail.com",
+      "passwordHash": "b560f28728e4df76653a95df85274091:0a1d754037cc5320072a9f2a1debac8e338a6545b35f9a45bef27195da8b79fbcaee782f562a187a10fda0ec1ec80f2947f5d354721aaa7944a8a6eb020bdd57"
+    }
+  ],
+  "settings": {
+    "festivalName": "GALAXIA i-FEST 2026",
+    "tagline": "WHERE MUSIC MEETS THE COSMOS",
+    "description": "A celebration of talent, creativity and student energy. Discover events, bring your team together and be part of Galaxia i-Fest.",
+    "organizer": "Sanpada College of Commerce & Technology",
+    "year": "2026",
+    "location": "Sanpada College of Commerce & Technology, Navi Mumbai",
+    "heroLogo": "GALAXIA|i-FEST",
+    "primaryColor": "#ed1024",
+    "registrationMessage": "Your event registration has been received. The event team will contact you with further details.",
+    "collegeTitle": "Sanpada College of Commerce & Technology",
+    "collegeIntro": "Established in 2004, Sanpada College of Commerce & Technology nurtures students through quality education and opportunities for academic, professional and personal development.",
+    "collegeDetails": "The college offers programmes across commerce, management and technology, and encourages participation in cultural festivals, sports, seminars, industrial visits and NSS activities. It is affiliated with the University of Mumbai for its degree programmes.",
+    "collegeAddress": "Plot No. 3, 4, 5, Sector 2, Sanpada (W), Behind Sanpada Railway Station, Navi Mumbai – 400705",
+    "collegeWebsite": "https://scct.edu.in/",
+    "sheetWebhookUrl": "",
+    "sheetWebhookToken": ""
+  },
+  "events": [
+    {
+      "title": "dfs",
+      "category": "sdf",
+      "day": "Day 1",
+      "date": "sdfd",
+      "time": "sdf",
+      "venue": "dsf",
+      "contact": "sdfds",
+      "description": "dsfds",
+      "rules": "sfdsfsdf",
+      "image": "",
+      "featured": false,
+      "id": "item-1796739014864-keb3p"
+    }
+  ],
+  "members": [],
+  "faqs": [],
+  "registrations": []
+}
