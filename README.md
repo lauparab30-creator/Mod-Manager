@@ -61,3 +61,4 @@ Back up `data/db.json` and `uploads/` regularly. Do not commit or publicly share
 - Configure a real payment provider/payment page before publishing any paid event. Payment confirmation must be checked in the provider dashboard; this site currently marks paid registrations as Pending.
 - Add a privacy notice and collect only participant details needed by the event team. Ensure the college/event organisers approve the form fields and data retention policy.
 # web-scct
+# web-scct.
