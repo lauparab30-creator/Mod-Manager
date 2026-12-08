@@ -63,3 +63,4 @@ Back up `data/db.json` and `uploads/` regularly. Do not commit or publicly share
 # web-scct
 # web-scct.
 # dgs
+# Mod-Manager
